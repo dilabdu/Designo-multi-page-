@@ -1,0 +1,51 @@
+// =====================
+// Variables
+// =====================
+
+// Font size base
+$html-font-size: 62.5%; // 1rem = 10px
+
+// =====================
+// Colors
+// =====================
+
+// Primary colors
+$color-header-background:#E7816B;
+$color-footer-background:#1d1c1e;
+$color-primary: #EB6E5D;  // Plum
+$color-black:   #000000;
+$color-white:   #FFFFFF;
+
+// Secondary colors
+$color-light-pink: #F7CAC9;
+$color-dark-gray:  #333333;
+$color-light-gray: #EAEAEA;
+$color-dark-black:#333136;
+
+// =====================
+// Typography
+// =====================
+
+// Fonts
+$font-primary: 'Josefin Sans', sans-serif;
+$font-secondary: 'Roboto', sans-serif;
+
+// Font sizes (rem)
+$font-size-large:4.8rem; // 48px
+$font-size-h1: 3.6rem;   // 36px
+$font-size-h2: 3.0rem;   // 30px
+$font-size-h3: 2.4rem;   // 24px
+$font-size-body: 1.6rem; // 16px
+$font-size-small: 1.4rem;// 14px
+$font-size-medium:1.5rem; //15px
+
+// Line heights
+$line-height-h1: 1.2;  // qisqa sarlavhalar uchun
+$line-height-h2: 1.3;
+$line-height-h3: 1.4;
+$line-height-body: 1.6;
+
+// Font weights
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-bold: 700;

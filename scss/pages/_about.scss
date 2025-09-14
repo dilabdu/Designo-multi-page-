@@ -1,0 +1,20 @@
+ul {
+  padding: 12rem;
+  padding: 12rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+}
+
+ul {
+  li {
+    a{
+      font-weight: $font-weight-regular;
+      font-size: $font-size-small;
+      letter-spacing: 2px;
+      color: $color-dark-black;
+      text-transform: uppercase;
+    }
+  }
+}
